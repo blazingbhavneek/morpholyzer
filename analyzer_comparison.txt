@@ -1,0 +1,951 @@
+=== Document Analyzer Comparison Results ===
+
+Analyzers used: SudachiPy, MeCab+Juman+KNP
+
+=== COMBINED UNKNOWN WORDS (149) ===
+Word: ケーブル
+  Found in: SudachiPy
+  Total frequency: 135
+  SudachiPy: 135
+----------------------------------------
+Word: 275k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 78
+  MeCab+Juman+KNP: 78
+----------------------------------------
+Word: 22k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 72
+  MeCab+Juman+KNP: 72
+----------------------------------------
+Word: 154k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 65
+  MeCab+Juman+KNP: 65
+----------------------------------------
+Word: ACSR
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 52
+  SudachiPy: 26
+  MeCab+Juman+KNP: 26
+----------------------------------------
+Word: 66k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 51
+  MeCab+Juman+KNP: 51
+----------------------------------------
+Word: MVA
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 42
+  SudachiPy: 21
+  MeCab+Juman+KNP: 21
+----------------------------------------
+Word: image
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 38
+  SudachiPy: 19
+  MeCab+Juman+KNP: 19
+----------------------------------------
+Word: 500k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 37
+  MeCab+Juman+KNP: 37
+----------------------------------------
+Word: TACSR
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 30
+  SudachiPy: 15
+  MeCab+Juman+KNP: 15
+----------------------------------------
+Word: ユニット
+  Found in: SudachiPy
+  Total frequency: 29
+  SudachiPy: 29
+----------------------------------------
+Word: リアクトル
+  Found in: SudachiPy
+  Total frequency: 23
+  SudachiPy: 23
+----------------------------------------
+Word: CVT
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 20
+  SudachiPy: 10
+  MeCab+Juman+KNP: 10
+----------------------------------------
+Word: ファイバ
+  Found in: SudachiPy
+  Total frequency: 16
+  SudachiPy: 16
+----------------------------------------
+Word: コンデンサ
+  Found in: SudachiPy
+  Total frequency: 15
+  SudachiPy: 15
+----------------------------------------
+Word: マンホール
+  Found in: SudachiPy
+  Total frequency: 14
+  SudachiPy: 14
+----------------------------------------
+Word: MVar
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 14
+  SudachiPy: 7
+  MeCab+Juman+KNP: 7
+----------------------------------------
+Word: インピーダンス
+  Found in: SudachiPy
+  Total frequency: 12
+  SudachiPy: 12
+----------------------------------------
+Word: OPGW
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 12
+  SudachiPy: 6
+  MeCab+Juman+KNP: 6
+----------------------------------------
+Word: ブスタイ
+  Found in: SudachiPy
+  Total frequency: 10
+  SudachiPy: 10
+----------------------------------------
+Word: トリプレックス
+  Found in: SudachiPy
+  Total frequency: 9
+  SudachiPy: 9
+----------------------------------------
+Word: フリッカ
+  Found in: SudachiPy
+  Total frequency: 7
+  SudachiPy: 7
+----------------------------------------
+Word: ポリエチレン
+  Found in: SudachiPy
+  Total frequency: 7
+  SudachiPy: 7
+----------------------------------------
+Word: バランス
+  Found in: SudachiPy
+  Total frequency: 6
+  SudachiPy: 6
+----------------------------------------
+Word: スペース
+  Found in: SudachiPy
+  Total frequency: 6
+  SudachiPy: 6
+----------------------------------------
+Word: Power
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: Voltage
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: Regulator
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: Automatic
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: Control
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: GIS
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: HCVT
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: HAl
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: LVR
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 6
+  SudachiPy: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: パターン
+  Found in: SudachiPy
+  Total frequency: 5
+  SudachiPy: 5
+----------------------------------------
+Word: スポット
+  Found in: SudachiPy
+  Total frequency: 4
+  SudachiPy: 4
+----------------------------------------
+Word: System
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 4
+  SudachiPy: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: Compensator
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 4
+  SudachiPy: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: Frequency
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 4
+  SudachiPy: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: UTACSR
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 4
+  SudachiPy: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: UTACIR
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 4
+  SudachiPy: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: kVA
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 4
+  SudachiPy: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: 650V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 4
+  MeCab+Juman+KNP: 4
+----------------------------------------
+Word: 430V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 4
+  MeCab+Juman+KNP: 4
+----------------------------------------
+Word: カーボンニュートラル
+  Found in: SudachiPy
+  Total frequency: 3
+  SudachiPy: 3
+----------------------------------------
+Word: タービン
+  Found in: SudachiPy
+  Total frequency: 3
+  SudachiPy: 3
+----------------------------------------
+Word: ディジタル
+  Found in: SudachiPy
+  Total frequency: 3
+  SudachiPy: 3
+----------------------------------------
+Word: パーセント
+  Found in: SudachiPy
+  Total frequency: 3
+  SudachiPy: 3
+----------------------------------------
+Word: ガスタービン
+  Found in: SudachiPy
+  Total frequency: 3
+  SudachiPy: 3
+----------------------------------------
+Word: 1.8m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 3
+  MeCab+Juman+KNP: 3
+----------------------------------------
+Word: レジリエンス
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: アンバランス
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: グリッド
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: プロセス
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: ンデンサ
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: インピー
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: ジャンパ
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: 3m
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: ミニクラッド
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: オシログラフ
+  Found in: SudachiPy
+  Total frequency: 2
+  SudachiPy: 2
+----------------------------------------
+Word: Line
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Drop
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Static
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Var
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: STATic
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: synchronous
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: COMpensator
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Dispatching
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Governor
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Free
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Over
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Load
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Relay
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Stabilizer
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: JEAG
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: iii
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Converter
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: JEC
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: IACSR
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: Est
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: kVar
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: HBR
+  Found in: SudachiPy, MeCab+Juman+KNP
+  Total frequency: 2
+  SudachiPy: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 50k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: 300V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: 100k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: 33k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: 11k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: 50V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: 160m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: 1.3m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 2
+  MeCab+Juman+KNP: 2
+----------------------------------------
+Word: センター
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: コネクト
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: マネージ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: マスタープラン
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: セキュリティ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: セキュリティポリシー
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: シミュレーション
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: リクアトル
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ランダム
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ミスマッチ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: スケールメリット
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: リアクタンス
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: スコット
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ガイドライン
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: サイクル
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: アレスタ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ダウンサイジング
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: リプレース
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: エネルギー
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: インピーダ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ピーダンス
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: インバー
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: マイクロ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: プライン
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: モルタル
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: メッセンジャワイヤ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: オフセット
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: コンクリート
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: クラッド
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: コンパクト
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ガソリンスタンド
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: パンザーマスト
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: スケール
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: トータル
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ブスセクション
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ランバック
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: プラント
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: ブロック
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: グループ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: スポットネットワ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: クリアランス
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: トリップ
+  Found in: SudachiPy
+  Total frequency: 1
+  SudachiPy: 1
+----------------------------------------
+Word: 100V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 101V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 200V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 202V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 20V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 40k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 25k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 60V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 2.5m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 1000k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 30V
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 240m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 410m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 2.1m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 150m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 500m
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+Word: 525k
+  Found in: MeCab+Juman+KNP
+  Total frequency: 1
+  MeCab+Juman+KNP: 1
+----------------------------------------
+
+=== CONSENSUS UNKNOWN WORDS (44) ===
+- ACSR
+- MVA
+- image
+- TACSR
+- CVT
+- MVar
+- OPGW
+- Power
+- Voltage
+- Regulator
+- Automatic
+- Control
+- GIS
+- HCVT
+- HAl
+- LVR
+- System
+- Compensator
+- Frequency
+- UTACSR
+- UTACIR
+- kVA
+- Line
+- Drop
+- Static
+- Var
+- STATic
+- synchronous
+- COMpensator
+- Dispatching
+- Governor
+- Free
+- Over
+- Load
+- Relay
+- Stabilizer
+- JEAG
+- iii
+- Converter
+- JEC
+- IACSR
+- Est
+- kVar
+- HBR
+
+=== ANALYZER-SPECIFIC WORDS ===
+
+SudachiPy only (72):
+  - エネルギー
+  - インピーダ
+  - グループ
+  - スケール
+  - マネージ
+  - コンデンサ
+  - サイクル
+  - ミスマッチ
+  - ディジタル
+  - ガスタービン
+  - プラント
+  - リアクタンス
+  - カーボンニュートラル
+  - ファイバ
+  - セキュリティ
+  - パンザーマスト
+  - シミュレーション
+  - ジャンパ
+  - コネクト
+  - アンバランス
+  - マスタープラン
+  - スペース
+  - トータル
+  - ブロック
+  - レジリエンス
+  - プライン
+  - モルタル
+  - ピーダンス
+  - コンクリート
+  - マイクロ
+  - スコット
+  - 3m
+  - ブスタイ
+  - トリプレックス
+  - ミニクラッド
+  - ユニット
+  - スケールメリット
+  - リアクトル
+  - プロセス
+  - クリアランス
+  - クラッド
+  - スポットネットワ
+  - オフセット
+  - フリッカ
+  - ポリエチレン
+  - スポット
+  - ブスセクション
+  - コンパクト
+  - リクアトル
+  - ケーブル
+  - タービン
+  - マンホール
+  - リプレース
+  - パーセント
+  - インピー
+  - インバー
+  - ガソリンスタンド
+  - インピーダンス
+  - ンデンサ
+  - ランバック
+  - センター
+  - トリップ
+  - ランダム
+  - セキュリティポリシー
+  - オシログラフ
+  - アレスタ
+  - メッセンジャワイヤ
+  - グリッド
+  - パターン
+  - バランス
+  - ガイドライン
+  - ダウンサイジング
+
+MeCab+Juman+KNP only (33):
+  - 33k
+  - 160m
+  - 1.3m
+  - 60V
+  - 20V
+  - 25k
+  - 650V
+  - 430V
+  - 525k
+  - 240m
+  - 410m
+  - 202V
+  - 50k
+  - 154k
+  - 101V
+  - 100V
+  - 150m
+  - 30V
+  - 1.8m
+  - 11k
+  - 66k
+  - 2.1m
+  - 100k
+  - 2.5m
+  - 1000k
+  - 200V
+  - 275k
+  - 22k
+  - 300V
+  - 500m
+  - 40k
+  - 50V
+  - 500k
